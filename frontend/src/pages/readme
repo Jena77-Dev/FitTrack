@@ -1,0 +1,149 @@
+// import { useState, useEffect } from "react"
+// import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+// import { Navigate } from 'react-router-dom';
+// import AuthForm from "./components/AuthForm";
+// import EmailVerification from "./pages/EmailVerification";
+// import Dashboard from "./components/Dashboard";
+// import HeroSection from "./pages/HeroSection";
+// import { Toaster } from "react-hot-toast";
+// import { AuthProvider, useAuth } from "./context/authContext";
+// import Navigation from "./components/Navigation";
+// import ExerciseDatabase from "./components/ExerciseDatabase";
+// import Profile from "./components/Profile";
+// import ProgressTracker from "./components/ProgressTracker";
+// import WorkoutPlanner from "./components/WorkoutPlanner";
+// import Login from "./pages/Login";
+// import Register from "./pages/Register";
+
+
+function App() {
+
+//   const [user, setUser] = useState(null);
+//   const [loading, setLoading] = useState(true);
+//   const { isAuthenticated, checkAuth } = useAuth();
+  // useEffect(() => {
+  //   checkAuth();
+  // }, [isAuthenticated]);
+
+//   useEffect(() => {
+//     checkAuth();
+//     setLoading(false);
+//   }, []); // Remove isAuthenticated from dependencies
+
+  // if (loading) {
+  //   return (
+  //     <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+  //       <div className="text-center">
+  //         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
+  //         <p className="text-gray-600">Loading...</p>
+  //       </div>
+  //     </div>
+  //   );
+  // }
+
+//   if (loading) {
+    // return (
+    //   <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+    //     <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600"></div>
+    //   </div>
+    // );
+//   }
+
+  // if (!isAuthenticated) {
+  //   return <AuthForm />;
+  // }
+
+//   return (
+//     <Router>
+//       <Routes>
+//         {/* Public Routes */}
+//         <Route
+//           path="/login"
+//           element={isAuthenticated ? <Navigate to="/dashboard" /> : <Login />}
+//         />
+//         <Route
+//           path="/register"
+//           element={isAuthenticated ? <Navigate to="/dashboard" /> : <Register />}
+//         />
+
+//         {/* Protected Routes */}
+//         <Route
+//           path="/*"
+//           element={
+//             isAuthenticated ? (
+//               <AuthenticatedApp />
+//             ) : (
+//               <Navigate to="/login" replace />
+//             )
+//           }
+//         />
+//       </Routes>
+//     </Router>
+//   );
+
+}
+
+// Separate component for authenticated routes
+// function AuthenticatedApp() {
+//   const user = JSON.parse(localStorage.getItem("user"))
+//   const [currentView, setCurrentView] = useState('dashboard');
+//   const renderCurrentView = () => {
+//     switch (currentView) {
+//       case 'dashboard':
+//         return <Dashboard user={user} />;
+//       case 'workouts':
+//         return <WorkoutPlanner user={user} />;
+//       case 'exercises':
+//         return <ExerciseDatabase />;
+//       case 'progress':
+//         return <ProgressTracker user={user} />;
+//       case 'profile':
+//         return <Profile user={user} />;
+//       default:
+//         return <Dashboard user={user} />;
+//     }
+//   };
+
+//   return (
+//     <div className="min-h-screen bg-gray-50">
+//       <Navigation currentView={currentView} setCurrentView={setCurrentView} />
+//       <Toaster />
+//       <main className="pt-16">
+//         {renderCurrentView()}
+//       </main>
+//     </div>
+//   );
+
+  // return (
+  //   <Router>
+  //     <Toaster
+  //       position="top-right"
+  //       toastOptions={{
+  //         duration: 4000,
+  //         style: {
+  //           background: "#363636",
+  //           color: "#fff",
+  //         },
+  //         success: {
+  //           style: {
+  //             background: "green",
+  //           },
+  //         },
+  //         error: {
+  //           style: {
+  //             background: "red",
+  //           },
+  //         },
+  //       }}
+  //     />
+  //     <Routes>
+  //       <Route path="/" element={<AuthForm />} />
+  //       <Route path="/login" element={<AuthForm />} />
+  //       <Route path="/verify-email/:token" element={<EmailVerification />} />
+  //       <Route path="/dashboard" element={<HeroSection />} />
+  //     </Routes>
+  //   </Router>
+  // );
+// }
+
+// export default App;
